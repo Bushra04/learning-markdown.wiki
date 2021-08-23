@@ -24,4 +24,9 @@ S.no| Name | Roll no | Interests
 [Digital Marketing Course](https://ect.co.in/digital-marketing-course/)
 
 ### Link to an email address
-[Click here to send an mail to Bushra] (mail to Bushra.tj04@gmail.com)
+
+[Click here to send an mail to Bushra](mailtoBushra.tj04@gmail.com)
+
+## Uploading an image 
+
+![moneyplant](https://i1.fnp.com/images/pr/l/v20201112010227/money-syngonium-plant-terrarium-set_1.jpg)
